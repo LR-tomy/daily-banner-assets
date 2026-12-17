@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2f98a"/><stop offset="1" stop-color="#8be04e"/></linearGradient></defs>
+<style>
+.it{transform-box:fill-box;transform-origin:center;animation-duration:6s;animation-timing-function:ease-out;animation-iteration-count:infinite;transform:scale(0);opacity:0}
+.it0{animation-name:it0}@keyframes it0{0%,14%{transform:translate(14px,54px) scale(0);opacity:0}15%{opacity:1}20%{transform:translate(0,0) scale(1.25)}23%,90%{transform:translate(0,0) scale(1);opacity:1}95%,100%{transform:translate(14px,54px) scale(0);opacity:0}}.it1{animation-name:it1}@keyframes it1{0%,20%{transform:translate(-30px,74px) scale(0);opacity:0}21%{opacity:1}26%{transform:translate(0,0) scale(1.25)}29%,90%{transform:translate(0,0) scale(1);opacity:1}95%,100%{transform:translate(-30px,74px) scale(0);opacity:0}}.it2{animation-name:it2}@keyframes it2{0%,26%{transform:translate(-74px,80px) scale(0);opacity:0}27%{opacity:1}32%{transform:translate(0,0) scale(1.25)}35%,90%{transform:translate(0,0) scale(1);opacity:1}95%,100%{transform:translate(-74px,80px) scale(0);opacity:0}}.it3{animation-name:it3}@keyframes it3{0%,32%{transform:translate(-174px,74px) scale(0);opacity:0}33%{opacity:1}38%{transform:translate(0,0) scale(1.25)}41%,90%{transform:translate(0,0) scale(1);opacity:1}95%,100%{transform:translate(-174px,74px) scale(0);opacity:0}}.it4{animation-name:it4}@keyframes it4{0%,38%{transform:translate(-220px,46px) scale(0);opacity:0}39%{opacity:1}44%{transform:translate(0,0) scale(1.25)}47%,90%{transform:translate(0,0) scale(1);opacity:1}95%,100%{transform:translate(-220px,46px) scale(0);opacity:0}}
+.fl{animation:fl 2s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.rot{animation:rot 4s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.lf{transform-box:view-box;transform-origin:862px 98px;animation:lf 6s ease-in-out infinite}
+@keyframes lf{0%,3%{transform:rotate(0)}4%{transform:rotate(-3deg)}5%{transform:rotate(2deg)}6%{transform:rotate(0)}14%,90%{transform:rotate(-115deg)}98%,100%{transform:rotate(0)}}
+.rf{transform-box:view-box;transform-origin:922px 98px;animation:rf 6s ease-in-out infinite}
+@keyframes rf{0%,3%{transform:rotate(0)}4%{transform:rotate(3deg)}5%{transform:rotate(-2deg)}6%{transform:rotate(0)}14%,90%{transform:rotate(115deg)}98%,100%{transform:rotate(0)}}
+.bx{transform-box:fill-box;transform-origin:center;animation:bx 6s ease-in-out infinite}
+@keyframes bx{0%,2%{transform:translateX(0)}3%{transform:translateX(-2px)}4%{transform:translateX(2px)}5%{transform:translateX(-2px)}6%,100%{transform:translateX(0)}}
+.cat{animation:cat 6s ease-in-out infinite}
+@keyframes cat{0%,45%{transform:translateY(0)}45%{transform:translateY(0px)}48%{transform:translateY(-6px)}51%{transform:translateY(0px)}54%{transform:translateY(-6px)}57%{transform:translateY(0px)}60%{transform:translateY(-6px)}63%{transform:translateY(0px)}66%{transform:translateY(-6px)}69%{transform:translateY(0px)}72%{transform:translateY(-6px)}75%{transform:translateY(0px)}78%{transform:translateY(-6px)}81%{transform:translateY(0px)}84%{transform:translateY(-6px)}87%{transform:translateY(0px)}84%,100%{transform:translateY(0)}}
+.arm{transform-box:view-box;transform-origin:1008px 92px;animation:arm 6s ease-in-out infinite}
+@keyframes arm{0%,40%{transform:rotate(0)}50%,84%{transform:rotate(38deg)}92%,100%{transform:rotate(0)}}
+.ey{transform-box:fill-box;transform-origin:center;animation:ey 6s infinite}
+@keyframes ey{0%,46%{transform:scaleY(1)}50%,84%{transform:scaleY(.12)}88%,100%{transform:scaleY(1)}}
+.sm{animation:sm 6s infinite;opacity:0}
+@keyframes sm{0%,48%{opacity:0}52%,84%{opacity:1}88%,100%{opacity:0}}
+.hd{transform-box:view-box;transform-origin:1004px 86px;animation:hd 6s ease-in-out infinite}
+@keyframes hd{0%,6%{transform:rotate(0)}12%,36%{transform:rotate(-8deg)}48%,84%{transform:rotate(4deg)}92%,100%{transform:rotate(0)}}
+.note{animation:nt 6s ease-out infinite;opacity:0}
+@keyframes nt{0%,50%{transform:translate(0,0);opacity:0}54%{opacity:1}74%,100%{transform:translate(14px,-34px);opacity:0}}
+.burst{transform-box:fill-box;transform-origin:center;animation:bu 6s ease-out infinite;opacity:0}
+@keyframes bu{0%,10%{transform:scale(.2);opacity:0}16%{transform:scale(1.2);opacity:1}30%,100%{transform:scale(1.8);opacity:0}}
+.tail{transform-box:view-box;transform-origin:1042px 112px;animation:tl 2.2s ease-in-out infinite}
+@keyframes tl{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(9deg)}}
+.ear{transform-box:fill-box;transform-origin:50% 100%;animation:er 3s infinite}
+@keyframes er{0%,86%,100%{transform:rotate(0)}91%{transform:rotate(-10deg)}}
+</style>
+<rect width="1200" height="150" fill="url(#bg)"/>
+<g fill="#fff" opacity=".35"><circle cx="820" cy="30" r="14"/><circle cx="1150" cy="30" r="10"/><circle cx="1170" cy="110" r="16"/></g>
+<rect y="132" width="1200" height="18" fill="#4fa83a" opacity=".4"/>
+<g class="burst" fill="#fff" stroke="#1f5a2a" stroke-width="1"><path transform="translate(892,92)" d="M0 -14 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3z"/></g>
+<g class="bx"><rect x="862" y="98" width="60" height="34" rx="2" fill="#c98f4a" stroke="#7a4f1e" stroke-width="2"/><rect x="886" y="98" width="12" height="34" fill="#e8c78a" opacity=".6"/><path d="M866 112 h18" stroke="#7a4f1e" stroke-width="2" opacity=".6"/>
+<g class="lf"><path d="M862 98 h31 v-7 h-31z" fill="#d9a35e" stroke="#7a4f1e" stroke-width="2" stroke-linejoin="round"/></g>
+<g class="rf"><path d="M922 98 h-31 v-7 h31z" fill="#d9a35e" stroke="#7a4f1e" stroke-width="2" stroke-linejoin="round"/></g></g>
+<g transform="translate(878,44)"><g class="it it0"><g class="fl" style="animation-delay:0.0s"><g class="rot"><rect x="-2" y="-11" width="4" height="5" fill="#5a7fc0" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="5" fill="#5a7fc0" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="5" fill="#5a7fc0" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="5" fill="#5a7fc0" transform="rotate(135)"/><rect x="-2" y="-11" width="4" height="5" fill="#5a7fc0" transform="rotate(180)"/><rect x="-2" y="-11" width="4" height="5" fill="#5a7fc0" transform="rotate(225)"/><rect x="-2" y="-11" width="4" height="5" fill="#5a7fc0" transform="rotate(270)"/><rect x="-2" y="-11" width="4" height="5" fill="#5a7fc0" transform="rotate(315)"/><circle r="8" fill="#6c8fc9"/><circle r="3" fill="#d5f56a"/></g></g></g></g><g transform="translate(922,24)"><g class="it it1"><g class="fl" style="animation-delay:-0.4s"><circle r="9" fill="#ffe66d" stroke="#b89a1c" stroke-width="1.5"/><rect x="-4" y="8" width="8" height="5" rx="1.5" fill="#8a8f99"/><path d="M-3 -3 q3 -4 6 0" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></g></g></g><g transform="translate(966,18)"><g class="it it2"><g class="fl" style="animation-delay:-0.8s"><g transform="rotate(35)"><rect x="-2" y="-4" width="4" height="16" rx="2" fill="#8a5a3b"/><path d="M-4 -4 h8 l-1 -9 q-3 -3 -6 0z" fill="#ff6fa8"/></g></g></g></g><g transform="translate(1066,24)"><g class="it it3"><g class="fl" style="animation-delay:-1.2000000000000002s"><g transform="rotate(-40)"><rect x="-3" y="-12" width="6" height="18" fill="#ffd23f" stroke="#a8841a" stroke-width="1"/><path d="M-3 6 h6 l-3 7z" fill="#f3d9b1"/><path d="M-1.2 10.500 h2.400 l-1.200 2.500z" fill="#333"/><rect x="-3" y="-15" width="6" height="4" fill="#ff7a9a"/></g></g></g></g><g transform="translate(1112,52)"><g class="it it4"><g class="fl" style="animation-delay:-1.6s"><path d="M0 -10 l3 7 l7.500 .6 l-5.700 5 l1.800 7.400 l-6.600 -4 l-6.600 4 l1.800 -7.400 l-5.700 -5 l7.500 -.6z" fill="#ffd23f" stroke="#b8861a" stroke-width="1.2"/></g></g></g>
+<g class="cat">
+<g class="tail"><path d="M1042 114 Q1074 114 1070 88 Q1068 72 1056 77" fill="none" stroke="#c8742c" stroke-width="10" stroke-linecap="round"/><path d="M1056 77 q-5 0 -6 5" fill="none" stroke="#5a2e10" stroke-width="10" stroke-linecap="round"/></g>
+<ellipse cx="1020" cy="102" rx="23" ry="29" fill="#c8742c"/><ellipse cx="1006" cy="106" rx="8" ry="17" fill="#e8b070"/>
+<g stroke="#8a4a18" stroke-width="2" stroke-linecap="round"><path d="M1028 86 l6 3M1030 98 l7 2M1028 110 l6 -1"/></g>
+<ellipse cx="1004" cy="130" rx="12" ry="4.500" fill="#e8b070"/>
+<g class="arm"><path d="M1010 92 L992 100" stroke="#c8742c" stroke-width="8" stroke-linecap="round"/><circle cx="989" cy="101" r="4.500" fill="#e8b070"/></g>
+<g class="hd"><circle cx="994" cy="70" r="16" fill="#c8742c"/>
+<path class="ear" d="M980 60 L981 39 L996 52Z" fill="#c8742c"/><path class="ear" d="M998 52 L1011 39 L1011 62Z" fill="#c8742c"/><path d="M984 52 l1 -9 l7 7z" fill="#f0a3b4"/><path d="M981 39 l5 4 l-6 0z M1011 39 l-5 4 l6 0z" fill="#5a2e10"/>
+<ellipse cx="988" cy="77" rx="7" ry="5" fill="#e8b070"/>
+<ellipse class="ey" cx="988" cy="67" rx="2.800" ry="3.600" fill="#7ccf4a"/><ellipse class="ey" cx="1000" cy="68" rx="2.600" ry="3.400" fill="#7ccf4a"/>
+<ellipse class="ey" cx="987.600" cy="67" rx="1.100" ry="3" fill="#111"/><ellipse class="ey" cx="999.600" cy="68" rx="1" ry="2.800" fill="#111"/>
+<g class="sm" stroke="#2a1a0a" stroke-width="1.800" stroke-linecap="round" fill="none"><path d="M984 68 q4 -4 8 0"/><path d="M996 69 q4 -4 8 0"/></g>
+<path d="M980 73 l3.500 0 l-1.700 2.600z" fill="#d97a8a"/>
+<g stroke="#4a2810" stroke-width="1.200" stroke-linecap="round"><path d="M990 76 L1016 72"/><path d="M990 77 L1018 78"/><path d="M990 78 L1015 84"/></g></g>
+<g class="note" fill="#1f5a2a"><path transform="translate(1030,50)" d="M0 0 v-12 l8 -2 v10 M0 0 a3 2.200 0 1 1 -.1 0z"/></g>
+<g class="note" fill="#fff" stroke="#1f5a2a" stroke-width=".8" style="animation-delay:.9s"><path transform="translate(1048,62)" d="M0 0 v-12 l8 -2 v10 M0 0 a3 2.200 0 1 1 -.1 0z"/></g>
+</g>
+<text x="40" y="92" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-weight="900" font-size="64" fill="#fff" stroke="#1f5a2a" stroke-width="7" paint-order="stroke" stroke-linejoin="round">新しい作業を楽しむ！</text>
+</svg>

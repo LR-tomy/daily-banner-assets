@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff2d9"/><stop offset="1" stop-color="#fbd9a8"/></linearGradient>
+<clipPath id="cp"><rect x="740" y="0" width="460" height="150"/></clipPath></defs>
+<style>
+.w1{animation:w1 6s linear infinite}
+@keyframes w1{from{transform:translateX(0)}to{transform:translateX(-160px)}}
+.w2{animation:w2 3.6s linear infinite}
+@keyframes w2{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+.rd{transform-box:fill-box;transform-origin:50% 100%;animation:rd 3s ease-in-out infinite}
+@keyframes rd{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-5px) rotate(3deg)}}
+.tail{transform-box:fill-box;transform-origin:100% 100%;animation:tl 2s ease-in-out infinite}
+@keyframes tl{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(9deg)}}
+.sc{transform-box:fill-box;transform-origin:100% 50%;animation:sc .9s ease-in-out infinite}
+@keyframes sc{0%,100%{transform:rotate(-8deg) scaleX(1)}50%{transform:rotate(10deg) scaleX(.85)}}
+.ey{transform-box:fill-box;transform-origin:center;animation:ey 5s infinite}
+@keyframes ey{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+.sp{transform-box:fill-box;transform-origin:center;animation:sp 2s ease-out infinite;opacity:0}
+@keyframes sp{0%{transform:translate(0,0) scale(.6);opacity:0}15%{opacity:1}100%{transform:translate(14px,-22px) scale(1);opacity:0}}
+.dot{animation:dt 3s ease-in-out infinite}
+@keyframes dt{0%,100%{opacity:.3}50%{opacity:.9}}
+</style>
+<rect width="1200" height="150" fill="url(#bg)"/>
+<circle cx="1140" cy="30" r="15" fill="#ffd23f" opacity=".9"/>
+<g fill="#fff"><circle class="dot" cx="790" cy="22" r="2"/><circle class="dot" style="animation-delay:1.2s" cx="880" cy="44" r="1.600"/></g>
+<g clip-path="url(#cp)"><g transform="translate(740,0)"><g class="w1"><path d="M0 112 Q40.0 103 80.0 112 T160 112 T240 112 T320 112 T400 112 T480 112 T560 112 T640 112 T720 112 T800 112 T880 112 T960 112 L960 150 L0 150Z" fill="#8fb3f2" stroke="#1d2f6f" stroke-width="1.500"/></g></g></g>
+<g transform="translate(1000,112)"><g class="rd">
+<g class="tail"><path d="M-22 -14 Q-46 -12 -44 -34 Q-43 -44 -35 -41" fill="none" stroke="#b5a9c4" stroke-width="8" stroke-linecap="round"/></g>
+<path d="M-50 -4 Q-50 4 -42 4 L40 4 Q58 4 64 -7 Q40 -10 -42 -10 Q-50 -10 -50 -4Z" fill="#ffd23f" stroke="#1d2f6f" stroke-width="1.800" stroke-linejoin="round"/>
+<path d="M-30 -3 L40 -3" stroke="#ff7f6e" stroke-width="2.500" stroke-linecap="round"/>
+<ellipse cx="-6" cy="-26" rx="18" ry="19" fill="#b5a9c4"/><ellipse cx="-1" cy="-20" rx="9" ry="12" fill="#ece6f2"/>
+<ellipse cx="-12" cy="-8" rx="8" ry="3.500" fill="#b5a9c4"/><ellipse cx="8" cy="-8" rx="8" ry="3.500" fill="#b5a9c4"/>
+<circle cx="12" cy="-47" r="12" fill="#b5a9c4"/><path d="M3 -54 L4 -68 L14 -58Z" fill="#b5a9c4"/><path d="M16 -58 L25 -66 L24 -51Z" fill="#b5a9c4"/><path d="M6 -59 l1 -5 l4 4z" fill="#e8a0ae"/>
+<ellipse cx="19" cy="-42" rx="6" ry="4.500" fill="#ece6f2"/>
+<ellipse class="ey" cx="12" cy="-50" rx="2" ry="2.700" fill="#2e8b57"/><ellipse class="ey" cx="19" cy="-50" rx="1.900" ry="2.600" fill="#2e8b57"/>
+<ellipse class="ey" cx="12.400" cy="-50" rx=".8" ry="2.200" fill="#111"/><ellipse class="ey" cx="19.400" cy="-50" rx=".8" ry="2.100" fill="#111"/>
+<path d="M22 -44 l3 0 l-1.500 2.200z" fill="#d97a8a"/>
+<g stroke="#6a5f78" stroke-width="1.100" stroke-linecap="round"><path d="M18 -42 L2 -46"/><path d="M18 -41 L1 -41"/><path d="M18 -40 L3 -36"/></g>
+<path d="M0 -38 q12 7 24 0 l-1 5 q-11 5 -22 0z" fill="#e5484d" stroke="#1d2f6f" stroke-width="1.200" stroke-linejoin="round"/>
+<g class="sc"><path d="M2 -34 L-22 -30 L-20 -24 L2 -28Z" fill="#e5484d" stroke="#1d2f6f" stroke-width="1.200" stroke-linejoin="round"/></g>
+</g></g>
+<g fill="#fff" stroke="#1d2f6f" stroke-width="1"><circle class="sp" cx="1064" cy="106" r="3"/><circle class="sp" style="animation-delay:.6s" cx="1068" cy="108" r="2.500"/><circle class="sp" style="animation-delay:1.2s" cx="1062" cy="109" r="2"/></g>
+<g clip-path="url(#cp)"><g transform="translate(740,0)"><g class="w2"><path d="M0 124 Q30.0 113 60.0 124 T120 124 T180 124 T240 124 T300 124 T360 124 T420 124 T480 124 T540 124 T600 124 T660 124 T720 124 T780 124 T840 124 T900 124 T960 124 L960 150 L0 150Z" fill="#3b6fd4" stroke="#1d2f6f" stroke-width="1.500"/></g></g></g>
+<text x="40" y="90" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-weight="900" font-size="56" fill="#fff" stroke="#1d2f6f" stroke-width="7" paint-order="stroke" stroke-linejoin="round">丁寧に、新しい流れに乗る</text>
+</svg>

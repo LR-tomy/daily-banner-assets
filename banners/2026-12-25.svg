@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7b8"/><stop offset="1" stop-color="#ffe066"/></linearGradient></defs>
+<style>
+.pt{animation-iteration-count:infinite;animation-timing-function:linear;opacity:0}
+@keyframes pt0{0%{transform:translate(740px,30px);opacity:0}8%{opacity:.9}50%{transform:translate(960px,59px)}92%{opacity:.9}100%{transform:translate(1190px,60px);opacity:0}}@keyframes pt1{0%{transform:translate(740px,60px);opacity:0}8%{opacity:.9}50%{transform:translate(960px,59px)}92%{opacity:.9}100%{transform:translate(1190px,30px);opacity:0}}@keyframes pt2{0%{transform:translate(740px,20px);opacity:0}8%{opacity:.9}50%{transform:translate(960px,49px)}92%{opacity:.9}100%{transform:translate(1190px,50px);opacity:0}}@keyframes pt3{0%{transform:translate(740px,80px);opacity:0}8%{opacity:.9}50%{transform:translate(960px,76px)}92%{opacity:.9}100%{transform:translate(1190px,45px);opacity:0}}
+.fl{animation:fl 4s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.sh{transform-box:fill-box;transform-origin:center;animation:sh 4s ease-in-out infinite}
+@keyframes sh{0%,100%{transform:scale(1);opacity:.35}50%{transform:scale(.72);opacity:.2}}
+.bl{transform-box:fill-box;transform-origin:50% 100%;animation:bl 4s ease-in-out infinite}
+@keyframes bl{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.hd{transform-box:fill-box;transform-origin:50% 100%;animation:hd 4s ease-in-out infinite}
+@keyframes hd{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.ey{transform-box:fill-box;transform-origin:center;animation:ey 5s infinite}
+@keyframes ey{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+.ear{transform-box:fill-box;transform-origin:50% 100%;animation:er 3s ease-in-out infinite}
+@keyframes er{0%,80%,100%{transform:rotate(0)}88%{transform:rotate(-10deg)}94%{transform:rotate(3deg)}}
+.cl{animation:cl 14s linear infinite}
+@keyframes cl{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+</style>
+<rect width="1200" height="150" fill="url(#bg)"/>
+<g class="cl" fill="#fff" opacity=".8"><g transform="translate(800,30)"><ellipse rx="26" ry="8"/><ellipse cx="-14" cy="-6" rx="14" ry="9"/><ellipse cx="10" cy="-8" rx="16" ry="10"/></g><g transform="translate(1160,52)"><ellipse rx="22" ry="7"/><ellipse cx="-10" cy="-5" rx="12" ry="8"/><ellipse cx="8" cy="-7" rx="13" ry="9"/></g></g>
+<path d="M0 150 L0 140 Q300 130 600 140 T1200 138 L1200 150Z" fill="#f2c94c"/>
+<g class="pt" style="animation-name:pt0;animation-duration:9s;animation-delay:-0s"><ellipse rx="4.500" ry="2" fill="#fff" stroke="#7a4b00" stroke-width="1" transform="rotate(-25)"/></g><g class="pt" style="animation-name:pt1;animation-duration:11s;animation-delay:-3s"><ellipse rx="4.500" ry="2" fill="#fff" stroke="#7a4b00" stroke-width="1" transform="rotate(-25)"/></g><g class="pt" style="animation-name:pt2;animation-duration:10s;animation-delay:-6s"><ellipse rx="4.500" ry="2" fill="#fff" stroke="#7a4b00" stroke-width="1" transform="rotate(-25)"/></g><g class="pt" style="animation-name:pt3;animation-duration:12s;animation-delay:-1.5s"><ellipse rx="4.500" ry="2" fill="#fff" stroke="#7a4b00" stroke-width="1" transform="rotate(-25)"/></g>
+<ellipse class="sh" cx="1030" cy="142" rx="24" ry="4" fill="#7a4b00"/>
+<g transform="translate(1030,104)"><g class="fl">
+<g class="bl"><path d="M0 -26 L-24 -37" stroke="#7a4b00" stroke-width="1.100" fill="none"/><path d="M0 -26 L-8 -51" stroke="#7a4b00" stroke-width="1.100" fill="none"/><path d="M0 -26 L10 -41" stroke="#7a4b00" stroke-width="1.100" fill="none"/><path d="M0 -26 L26 -49" stroke="#7a4b00" stroke-width="1.100" fill="none"/><path d="M0 -26 L0 -31" stroke="#7a4b00" stroke-width="1.100" fill="none"/><ellipse cx="-24" cy="-50" rx="11" ry="13" fill="#ff7f6e" stroke="#7a4b00" stroke-width="1.500"/><path d="M-26 -37 l2 3 l2 -3z" fill="#ff7f6e" stroke="#7a4b00" stroke-width="1"/><ellipse cx="-28" cy="-55" rx="2.500" ry="4" fill="#fff" opacity=".6"/><ellipse cx="-8" cy="-64" rx="11" ry="13" fill="#6fcf97" stroke="#7a4b00" stroke-width="1.500"/><path d="M-10 -51 l2 3 l2 -3z" fill="#6fcf97" stroke="#7a4b00" stroke-width="1"/><ellipse cx="-12" cy="-69" rx="2.500" ry="4" fill="#fff" opacity=".6"/><ellipse cx="10" cy="-54" rx="11" ry="13" fill="#5fb7e8" stroke="#7a4b00" stroke-width="1.500"/><path d="M8 -41 l2 3 l2 -3z" fill="#5fb7e8" stroke="#7a4b00" stroke-width="1"/><ellipse cx="6" cy="-59" rx="2.500" ry="4" fill="#fff" opacity=".6"/><ellipse cx="26" cy="-62" rx="11" ry="13" fill="#c58bff" stroke="#7a4b00" stroke-width="1.500"/><path d="M24 -49 l2 3 l2 -3z" fill="#c58bff" stroke="#7a4b00" stroke-width="1"/><ellipse cx="22" cy="-67" rx="2.500" ry="4" fill="#fff" opacity=".6"/><ellipse cx="0" cy="-44" rx="11" ry="13" fill="#ff9ac1" stroke="#7a4b00" stroke-width="1.500"/><path d="M-2 -31 l2 3 l2 -3z" fill="#ff9ac1" stroke="#7a4b00" stroke-width="1"/><ellipse cx="-4" cy="-49" rx="2.500" ry="4" fill="#fff" opacity=".6"/></g>
+<path d="M-18 4 L0 -26 L18 4" stroke="#7a4b00" stroke-width="1.300" fill="none"/>
+<g class="hd"><circle cx="2" cy="-6" r="12" fill="#7c8696"/>
+<path d="M-7 -13 L-6 -27 L4 -17Z" fill="#7c8696"/><g class="ear"><path d="M8 -17 L17 -25 L16 -10Z" fill="#7c8696"/></g><path d="M-5 -18 l0 -5 l4 4z" fill="#e8a0ae"/>
+<ellipse cx="10" cy="-2" rx="6" ry="4.500" fill="#fff"/>
+<ellipse class="ey" cx="3" cy="-8" rx="2" ry="2.600" fill="#e8a317"/><ellipse class="ey" cx="11" cy="-8" rx="1.900" ry="2.500" fill="#e8a317"/>
+<ellipse class="ey" cx="3.400" cy="-8" rx=".8" ry="2.100" fill="#111"/><ellipse class="ey" cx="11.400" cy="-8" rx=".8" ry="2" fill="#111"/>
+<path d="M13 -3 l3 0 l-1.500 2.200z" fill="#d97a8a"/>
+<g stroke="#4a5160" stroke-width="1.100" stroke-linecap="round"><path d="M9 -2 L-8 -6"/><path d="M9 -1 L-9 -1"/><path d="M9 0 L-7 4"/></g></g>
+<path d="M-22 4 L22 4 L16 30 L-16 30Z" fill="#c98f4f" stroke="#7a4b00" stroke-width="1.800" stroke-linejoin="round"/>
+<path d="M-20 12 H20 M-18 20 H18 M-7 4 L-6 30 M7 4 L6 30" stroke="#8a5a2a" stroke-width="1.400" fill="none"/>
+<ellipse cx="-8" cy="4" rx="5" ry="3.500" fill="#7c8696"/><ellipse cx="14" cy="4" rx="5" ry="3.500" fill="#fff"/>
+</g></g>
+<text x="40" y="98" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-weight="900" font-size="72" fill="#fff" stroke="#7a4b00" stroke-width="8" paint-order="stroke" stroke-linejoin="round">軽やかに取り組む</text>
+</svg>

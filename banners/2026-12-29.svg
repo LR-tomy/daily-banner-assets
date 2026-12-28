@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e3c0"/><stop offset="1" stop-color="#e8c48a"/></linearGradient>
+<linearGradient id="ab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8c48a" stop-opacity="0"/><stop offset="1" stop-color="#7a4a22" stop-opacity=".85"/></linearGradient></defs>
+<style>
+.walk{animation:wk 9s linear infinite}
+@keyframes wk{0%{transform:translateX(0);opacity:1}80%{transform:translateX(370px);opacity:1}93%{transform:translateX(370px);opacity:1}96%{transform:translateX(370px);opacity:0}96.1%{transform:translateX(0);opacity:0}99%,100%{transform:translateX(0);opacity:1}}
+.hop{animation:hp 9s ease-in-out infinite}
+@keyframes hp{0%,33%{transform:translateY(0)}40%{transform:translateY(-30px)}47%,100%{transform:translateY(0)}}
+.sw{transform-box:fill-box;transform-origin:50% 100%;animation:sw 1.6s ease-in-out infinite}
+@keyframes sw{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.pole{transform-box:fill-box;transform-origin:50% 50%;animation:pl 1.6s ease-in-out infinite}
+@keyframes pl{0%,100%{transform:rotate(7deg)}50%{transform:rotate(-7deg)}}
+.l1,.l2{transform-box:fill-box;transform-origin:50% 0}
+.l1{animation:s1 .7s ease-in-out infinite}.l2{animation:s2 .7s ease-in-out infinite}
+@keyframes s1{0%,100%{transform:rotate(14deg)}50%{transform:rotate(-14deg)}}
+@keyframes s2{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
+.tail{transform-box:fill-box;transform-origin:100% 100%;animation:tl 1.4s ease-in-out infinite}
+@keyframes tl{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(9deg)}}
+.cp{transform-box:fill-box;transform-origin:100% 0;animation:cp .7s ease-in-out infinite}
+@keyframes cp{0%,100%{transform:rotate(-7deg) scaleX(1)}50%{transform:rotate(9deg) scaleX(.85)}}
+.ey{transform-box:fill-box;transform-origin:center;animation:ey 5s infinite}
+@keyframes ey{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
+.fg{transform-box:fill-box;transform-origin:0 100%;animation:fg 1s ease-in-out infinite}
+@keyframes fg{0%,100%{transform:skewY(0)}50%{transform:skewY(-8deg)}}
+.cl{animation:cl 12s linear infinite}
+@keyframes cl{from{transform:translateX(0)}to{transform:translateX(-90px)}}
+.dot{animation:dt 3s ease-in-out infinite}
+@keyframes dt{0%,100%{opacity:.3}50%{opacity:.9}}
+</style>
+<rect width="1200" height="150" fill="url(#bg)"/>
+<path d="M700 100 L760 62 L810 80 L870 48 L930 84 L990 58 L1050 82 L1110 54 L1200 90 L1200 110 L700 110Z" fill="#dcae72" opacity=".7"/>
+<g class="cl" fill="#fff" opacity=".85"><g transform="translate(760,26)"><ellipse rx="22" ry="7"/><ellipse cx="-10" cy="-5" rx="12" ry="8"/><ellipse cx="8" cy="-7" rx="13" ry="9"/></g><g transform="translate(1120,36)"><ellipse rx="20" ry="6"/><ellipse cx="-9" cy="-4" rx="11" ry="7"/><ellipse cx="8" cy="-6" rx="12" ry="8"/></g></g>
+<rect x="740" y="100" width="390" height="50" fill="url(#ab)"/>
+<path d="M660 150 L660 96 L740 96 L740 150Z" fill="#b5763a" stroke="#5a3a1a" stroke-width="2.500" stroke-linejoin="round"/><path d="M670 112 H730 M670 128 H730" stroke="#8a5528" stroke-width="3" opacity=".6"/>
+<path d="M1130 150 L1130 96 L1200 96 L1200 150Z" fill="#b5763a" stroke="#5a3a1a" stroke-width="2.500" stroke-linejoin="round"/><path d="M1140 112 H1200 M1140 128 H1200" stroke="#8a5528" stroke-width="3" opacity=".6"/>
+<path d="M740 96 L1130 96" stroke="#5a3a1a" stroke-width="3.500" stroke-linecap="round"/>
+<g transform="translate(930,96)"><rect x="-1.500" y="-26" width="3" height="26" fill="#5a3a1a"/><path class="fg" d="M1.500 -26 L22 -20 L1.500 -13Z" fill="#e5484d" stroke="#5a3a1a" stroke-width="1.400" stroke-linejoin="round"/></g>
+<g transform="translate(745,96)"><g class="walk"><g class="hop"><g class="sw">
+<g class="tail"><path d="M-22 -26 Q-45 -28 -42 -46 Q-41 -56 -33 -53" fill="none" stroke="#f4f1ea" stroke-width="7" stroke-linecap="round"/><path d="M-41 -44 l5 1 M-40 -50 l5 1" stroke="#c9c2b5" stroke-width="2.500" stroke-linecap="round"/></g>
+<rect class="l2" x="-18" y="-14" width="6" height="14" rx="3" fill="#e3dfd5"/><rect class="l1" x="8" y="-14" width="6" height="14" rx="3" fill="#e3dfd5"/>
+<ellipse cx="0" cy="-24" rx="25" ry="13" fill="#f4f1ea"/>
+<g class="cp"><path d="M12 -32 L-24 -30 L-18 -12 L10 -20Z" fill="#e5484d" stroke="#5a3a1a" stroke-width="1.400" stroke-linejoin="round"/></g>
+<rect class="l1" x="-10" y="-14" width="6" height="14" rx="3" fill="#f4f1ea"/><rect class="l2" x="16" y="-14" width="6" height="14" rx="3" fill="#f4f1ea"/>
+<ellipse cx="-7" cy="0" rx="5" ry="2.500" fill="#fff"/><ellipse cx="19" cy="0" rx="5" ry="2.500" fill="#fff"/>
+<circle cx="25" cy="-36" r="12" fill="#f4f1ea"/><path d="M16 -43 L18 -57 L27 -47Z" fill="#f4f1ea"/><path d="M29 -47 L38 -55 L37 -40Z" fill="#f4f1ea"/><path d="M19 -48 l1 -6 l4 4z" fill="#f2a1b0"/>
+<ellipse cx="32" cy="-31" rx="6" ry="4.500" fill="#fff"/>
+<ellipse class="ey" cx="27" cy="-38" rx="2" ry="2.700" fill="#5fb7e8"/><ellipse class="ey" cx="34" cy="-38" rx="1.900" ry="2.600" fill="#5fb7e8"/>
+<ellipse class="ey" cx="27.300" cy="-38" rx=".8" ry="2.200" fill="#111"/><ellipse class="ey" cx="34.300" cy="-38" rx=".8" ry="2.100" fill="#111"/>
+<path d="M35 -33 l3 0 l-1.500 2.200z" fill="#d97a8a"/>
+<g stroke="#8a8478" stroke-width="1.100" stroke-linecap="round"><path d="M30 -31 L13 -35"/><path d="M30 -30 L12 -30"/><path d="M30 -29 L14 -25"/></g>
+<g class="pole"><path d="M-62 -18 L78 -18" stroke="#5a3a1a" stroke-width="3.500" stroke-linecap="round"/><circle cx="-62" cy="-18" r="4" fill="#e5484d" stroke="#5a3a1a" stroke-width="1.200"/><circle cx="78" cy="-18" r="4" fill="#e5484d" stroke="#5a3a1a" stroke-width="1.200"/></g>
+<ellipse cx="12" cy="-18" rx="5" ry="3.500" fill="#fff" stroke="#8a8478" stroke-width=".8"/>
+</g></g></g></g>
+<text x="40" y="98" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-weight="900" font-size="72" fill="#fff" stroke="#5a3a1a" stroke-width="8" paint-order="stroke" stroke-linejoin="round">大胆かつ慎重に！</text>
+</svg>
